@@ -1,0 +1,28 @@
+# Experimental projects
+/Experiments/
+
+# Dependencies
+**/node_modules/
+
+# Next.js
+**/.next/
+**/out/
+
+# Build outputs
+**/build/
+**/dist/
+
+# Environment variables
+**/.env
+**/.env.*
+!**/.env.example
+
+# Deployment
+**/.vercel/
+
+# Logs
+**/*.log
+
+# OS files
+.DS_Store
+Thumbs.db
